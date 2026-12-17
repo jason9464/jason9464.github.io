@@ -3,8 +3,8 @@
 @article{heo2026scaling,
   title={Scaling Influence Functions in LLMs through Eigenbasis-Corrected One-Bit Gradient Projection},
   author={Heo, Jaeseung and Rosser, J and Kim, Dongwoo},
-  journal={arXiv preprint},
-  year={2026},
+  journal={International Conference on Learning Representations (<span style="color:#b509ac;">ICLR</span>)},
+  year={2027},
   selected={true},
   arxiv={2609.37842},
   abstract={Influence functions estimate how individual training examples affect the behavior of large language models (LLMs). Analyzing how training data influence different behaviors of an LLM involves repeated influence computation. Reusing stored training gradients reduces the computational cost, but storing full gradients is prohibitively expensive at LLM scale. We study how to compress these gradients while preserving influence estimates for future queries that are unknown at storage time. Through a worst-case analysis, we characterize the optimal fixed-dimensional linear representation and propose eigenbasis-corrected one-bit gradient projection (EOGP) to approximate it at scale. Specifically, EOGP uses EK-FAC to reduce gradient dimensionality, then applies PCA within the retained subspace to learn compression directions from the training gradients. We then apply one-bit quantization to the resulting coordinates, allowing more coordinates to be retained within a fixed storage budget. On GPT-2, EOGP predicts retraining outcomes more accurately than the evaluated compression baselines while using one-sixteenth of their per-example storage. On OLMo 2 SFT models from 1B to 32B parameters, EOGP remains competitive with the baselines allocated over 100 times as much storage per example.}
@@ -13,8 +13,8 @@
 @article{heo2026interaction,
   title={Interaction-Aware Influence Functions for Group Attribution},
   author={Heo, Jaeseung and Yun, Kyeongheung and Choi, Youngbin and Hwang, Sehyun and Ok, Jungseul and Kim, Dongwoo},
-  journal={Mechanistic Interpretability Workshop at the International Conference on Machine Learning (<span style="color:#b509ac;">ICMLW</span>)},
-  year={2026},
+  journal={International Conference on Learning Representations (<span style="color:#b509ac;">ICLR</span>)},
+  year={2027},
   selected={true},
   arxiv={2605.15675},
   abstract={Influence functions approximate how removing a training example changes a quantity of interest, called the target function, such as a held-out loss. To estimate the influence of a group of examples, the standard practice is to sum the individual influences of its members. However, this sum does not capture how examples jointly affect the target: a pair of examples may be redundant or complementary, but the sum cannot distinguish these cases. We propose an interaction-aware influence function that characterizes how interactions between examples influence the target. By expanding the target to second order around the trained parameters, we obtain an estimator that augments the standard sum with a pairwise interaction term that captures the alignment between two examples' effects on the target. We empirically evaluate our estimator in two settings. First, on six dataset-model pairs spanning logistic regression, MLPs, and ResNet-9, our estimator tracks leave-group-out retraining substantially better than first-order influence across all settings. Second, when used as a greedy selection rule for instruction-tuning data on Llama-3.1-8B, it beats prior influence-based and representation-similarity baselines on five of seven downstream tasks, in a regime where standard influence-based selection underperforms random selection.}
